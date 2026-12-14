@@ -1,0 +1,9 @@
+#!/bin/sh
+# ARA 408 Contrato — lançador local. Compila e roda a partir do código-fonte
+# (Go, só biblioteca padrão); nada é baixado e nada sai da máquina.
+set -eu
+cd "$(dirname "$0")/.."
+if [ -x build/ara408 ]; then
+  exec build/ara408 "$@"
+fi
+exec go run . "$@"
