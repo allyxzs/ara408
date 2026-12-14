@@ -1,5 +1,21 @@
 # Changelog
 
+## Redesenho de interface — 2026-12-14
+
+- A interface web deixa o esqueleto genérico (cabeçalho + abas + tabelas)
+  e vira a escritura do cartório: folha de papel timbrado sobre a mesa,
+  brasão com a balança, moldura dupla, marca d'água, preâmbulo lavrado e
+  marcadores de livro na borda da folha.
+- Spec e código são juntados como anexos pautados (A–D, com furos de
+  arquivo e margem vermelha); o resultado é redigido em cláusulas
+  numeradas com alíneas, as quebras como rescisões carimbadas e as
+  mudanças compatíveis como aditamentos, com valores em tinta azul.
+- Encerramento com linhas de assinatura, rubricas e o selo em relevo
+  dourado de borda serrilhada (SVG à mão, texto em arco).
+- `assets/demo.gif`, `assets/print.png` e `assets/grafico.svg`
+  regenerados na nova identidade, com os mesmos valores reais do
+  exemplo. Núcleo Go, CLI, API JSON e testes inalterados.
+
 ## 1.0.0 — 2026-12-14
 
 - Lançamento inicial do ARA 408 Contrato (família 4xx, ferramenta de

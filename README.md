@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/demo.gif" alt="ARA 408 Contrato conferindo rotas e carimbando o selo" width="820">
+  <img src="assets/demo.gif" alt="Escritura do ARA 408: cláusulas conferidas e selo em relevo dourado aposto" width="820">
 </p>
 
 <p align="center">
-  <img src="assets/logo.svg" alt="Logo do ARA 408 — contrato assinado com selo de cera" width="180">
+  <img src="assets/logo.svg" alt="Logo do ARA 408 — contrato assinado com selo" width="180">
 </p>
 
 <h1 align="center">ARA 408 — Contrato</h1>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/print.png" alt="Folha do cartório com as cláusulas conferidas" width="820">
+  <img src="assets/print.png" alt="Folha timbrada do cartório com brasão, cláusulas numeradas e selo serrilhado" width="820">
 </p>
 
 ## O que ele confere
@@ -93,9 +93,16 @@ make build                                         # binário em build/ara408
 Códigos de saída, pensados para CI: `0` confere/compatível, `1`
 divergência ou quebra de contrato, `2` erro de uso ou de leitura.
 
-A interface web é uma folha de papel timbrado com selo de cera: duas
-cláusulas (contrato × código e versão × versão), exemplos já lavrados
-nos campos e veredito carimbado ao conferir.
+A interface web é a própria escritura do cartório, sobre a mesa: folha
+de papel timbrado com brasão, moldura dupla e marca d'água, preâmbulo
+lavrado ("Saibam quantos esta escritura virem…"), marcadores de livro na
+borda e os exemplos já juntados como anexos pautados (A–D). Não há
+tabelas nem cartões: o resultado sai redigido em cláusulas numeradas
+("Cláusula 1ª — das operações que conferem", com alíneas), as quebras
+viram **rescisões** carimbadas, as mudanças compatíveis viram
+**aditamentos**, os valores são preenchidos em tinta azul de
+esferográfica e a folha fecha com linhas de assinatura, rubricas e o
+selo em relevo dourado de borda serrilhada.
 
 ## Formatos de spec
 
@@ -195,7 +202,7 @@ ara408/
 ├── diff.go               breaking changes entre versões
 ├── examples.go           API da Loja v1/v2 + código de exemplo
 ├── server.go             API JSON local (127.0.0.1:4080)
-├── page.go               folha do cartório (HTML/CSS/JS embutidos)
+├── page.go               escritura do cartório (HTML/CSS/JS embutidos)
 ├── chart.go              grafico.svg determinístico
 ├── ara408_test.go        testes
 ├── tools/make_gifs.py    gera demo.gif e print.png (Pillow, 820×460)
